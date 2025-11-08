@@ -416,8 +416,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 This project was adapted from the excellent Django E-commerce tutorial series by **Very Academy**.
 
 - **Original Project**: Django Ecommerce Project v1 2021
-- **Created by**: [Very Academy](https://github.com/veryacademy)
-- **YouTube Tutorial**: [Django E-commerce Series](https://www.youtube.com/watch?v=UqSJCVePEWU&list=PLOLrQ9Pn6caxY4Q1U9RjO1bulQp5NDYS_)
 - **Original Repository**: [django-ecommerce-project](https://github.com/veryacademy/django-ecommerce-project)
 
 Special thanks to the Django community and all contributors who have helped improve this project.
